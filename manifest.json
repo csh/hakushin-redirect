@@ -1,0 +1,31 @@
+{
+    "manifest_version": 2,
+    "name": "Hakush.in Redirect",
+    "developer": {
+        "name": "csh",
+        "url": "https://github.com/csh"
+    },
+    "homepage_url": "https://github.com/csh/hakushin-redirect",
+    "version": "0.1.0",
+    "description": "Redirect hakush.in URLs to gachabase automatically",
+    "permissions": [
+        "webRequest",
+        "webRequestBlocking",
+        "*://*.hakush.in/*"
+    ],
+    "background": {
+        "scripts": [
+            "background.js"
+        ]
+    },
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "hakushin-redirect@csh.smrkn.com",
+            "data_collection_permissions": {
+                "required": [
+                    "none"
+                ]
+            }
+        }
+    }
+}
